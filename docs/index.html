@@ -396,7 +396,7 @@ html[dir=rtl] .brain .cost small{font-family:"IBM Plex Sans Arabic"}
 .sto .ring{width:84px;height:84px;border-radius:50%;padding:3px;background:conic-gradient(var(--orange),var(--gold),var(--orange))}.sto.seen .ring{background:var(--line)}
 .sto img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg);display:block}.sto b{font-size:13px;font-weight:600;text-align:center;line-height:1.2}
 .sto:focus-visible .ring{outline:3px solid var(--teal);outline-offset:3px}
-.vh{font-size:22px;margin:44px 0 0}.vnote{color:var(--muted);font-size:15px;margin:6px 0 0}#video .vh+.vnote+.vidWrap,#video .vh+.vidWrap{margin-top:18px}
+.vh{font-size:22px;margin:44px 0 0}.vcred{font-size:13px;margin-top:8px}.vnote{color:var(--muted);font-size:15px;margin:6px 0 0}#video .vh+.vnote+.vidWrap,#video .vh+.vidWrap{margin-top:18px}
 .sv{position:fixed;inset:0;z-index:100;background:rgba(5,8,18,.94);display:flex;align-items:center;justify-content:center}.sv[hidden]{display:none}
 .svBox{position:relative;height:min(92vh,calc(92vw*16/9));aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#0f1730}
 .svBox video{width:100%;height:100%;display:block}.svBars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:3}
@@ -769,9 +769,9 @@ html[dir=rtl] .tour{font-family:"Alexandria",sans-serif;padding:7px 16px 7px 7px
     <button type="button" class="sto" data-s="6"><span class="ring"><img src="stories/st7.jpg" alt="" loading="lazy"></span><b data-i="sto.7"></b></button>
   </div>
   <h3 class="vh" data-i="vd.t"></h3><p class="vnote" data-i="vd.d"></p>
-  <div class="vidWrap"><video controls preload="metadata" playsinline poster="demo-poster.jpg" src="rafeeq-demo.mp4" aria-label="Rafeeq demo app, recorded in test mode"></video></div>
+  <div class="vidWrap"><video controls preload="metadata" playsinline poster="demo-poster.jpg" src="rafeeq-demo.mp4" aria-label="Rafeeq demo app, recorded in test mode"></video></div><p class="vnote vcred" data-i="vcr"></p>
   <h3 class="vh" data-i="vp.t"></h3>
-  <div class="vidWrap"><video controls preload="metadata" playsinline poster="video-poster.jpg" src="rafeeq-prototype-video.mp4" aria-label="Rafeeq prototype video"><track kind="captions" src="captions-en.vtt" srclang="en" label="English"><track kind="captions" src="captions-ar.vtt" srclang="ar" label="العربية"></video></div>
+  <div class="vidWrap"><video controls preload="metadata" playsinline poster="video-poster.jpg" src="rafeeq-prototype-video.mp4" aria-label="Rafeeq prototype video"><track kind="captions" src="captions-en.vtt" srclang="en" label="English"><track kind="captions" src="captions-ar.vtt" srclang="ar" label="العربية"></video></div><p class="vnote vcred" data-i="vcr"></p>
 </div></section>
 <section id="play"><div class="wrap" id="sim">
   <h2 data-i="pl.t"></h2><p class="lead" data-i="s.l"></p>
@@ -979,7 +979,7 @@ f1:"See",f1d:"Camera frame every few seconds.",f2:"Think",f2d:"Gemma 3 checks th
 m1:"Works offline",m2:"No account needed",m3:"Video never leaves home",m4:"Open model",
 "hw.k":"Hardware","hw.t":"Everyday parts. Friendly shape.",
 hw1:"Camera",hw1d:"ESP32-S3",hw2:"LED eyes",hw2d:"Color = mood",hw3:"Speaker + mic",hw3d:"Talks and listens",hw4:"2 servos",hw4d:"Head turns and nods",hw5:"3D-printed body",hw5d:"No sharp edges",hw6:"Raspberry Pi 5",hw6d:"Runs Gemma 3 offline",
-"v.k":"Prototype video","v.t":"Clips from the demo","sto.k":"Tap a story. Each one is a real clip from the demo app.","sto.1":"Coaching","sto.2":"Timer","sto.3":"Calm mode","sto.4":"Band","sto.5":"Parents","sto.6":"Fading","sto.7":"Privacy","vd.t":"The demo app, recorded","vd.d":"Recorded in test mode: the app gives scripted answers instead of Gemma, and the camera shows a drawing.","vp.t":"Yousef's morning, the story video",
+"v.k":"Prototype video","v.t":"Clips from the demo","sto.k":"Tap a story. Each one is a real clip from the demo app.","sto.1":"Coaching","sto.2":"Timer","sto.3":"Calm mode","sto.4":"Band","sto.5":"Parents","sto.6":"Fading","sto.7":"Privacy","vcr":"Video made with Claude Opus 5.5 · Rafeeq's AI model: Gemma 3 (4B), running offline","vd.t":"The demo app, recorded","vd.d":"Recorded in test mode: the app gives scripted answers instead of Gemma, and the camera shows a drawing.","vp.t":"Yousef's morning, the story video",
 "e.k":"The goal","e.t":"Rafeeq wins when it's not needed.","e.c":"Play the simulation",
 "c.t":"What families use today","c.l":"Others help a little. None see the child, speak his dialect and step back.",
 "c.h1":"Picture chart","c.h2":"Parent at every step","c.h3":"Tablet app","c.h4":"Rafeeq",
@@ -1074,7 +1074,7 @@ f1:"يشوف",f1d:"صورة من الكاميرا كل كم ثانية.",f2:"ي�
 m1:"يشتغل بدون إنترنت",m2:"بدون حساب",m3:"الفيديو ما يطلع من البيت",m4:"نموذج مفتوح",
 "hw.k":"القطع","hw.t":"قطع متوفرة. شكل ودود.",
 hw1:"كاميرا",hw1d:"ESP32-S3",hw2:"عيون LED",hw2d:"اللون = المزاج",hw3:"سماعة ومايك",hw3d:"يتكلم ويسمع",hw4:"٢ سيرفو",hw4d:"الرأس يلف ويهز",hw5:"جسم مطبوع 3D",hw5d:"بدون حواف حادة",hw6:"Raspberry Pi 5",hw6d:"يشغّل Gemma 3 بدون إنترنت",
-"v.k":"فيديو النموذج","v.t":"مقاطع من التطبيق","sto.k":"اضغط على ستوري. كل وحدة مقطع حقيقي من التطبيق.","sto.1":"التوجيه","sto.2":"المؤقت","sto.3":"الهدوء","sto.4":"السوار","sto.5":"الأهل","sto.6":"التدرّج","sto.7":"الخصوصية","vd.t":"التطبيق التجريبي، مسجّل","vd.d":"مسجّل في وضع الاختبار: التطبيق يعطي ردود مكتوبة مسبقاً بدل Gemma، والكاميرا تعرض رسمة.","vp.t":"صباح يوسف، فيديو القصة",
+"v.k":"فيديو النموذج","v.t":"مقاطع من التطبيق","sto.k":"اضغط على ستوري. كل وحدة مقطع حقيقي من التطبيق.","sto.1":"التوجيه","sto.2":"المؤقت","sto.3":"الهدوء","sto.4":"السوار","sto.5":"الأهل","sto.6":"التدرّج","sto.7":"الخصوصية","vcr":"الفيديو مصنوع بـ Claude Opus 5.5 · نموذج رفيق: Gemma 3 (4B) بدون إنترنت","vd.t":"التطبيق التجريبي، مسجّل","vd.d":"مسجّل في وضع الاختبار: التطبيق يعطي ردود مكتوبة مسبقاً بدل Gemma، والكاميرا تعرض رسمة.","vp.t":"صباح يوسف، فيديو القصة",
 "e.k":"الهدف","e.t":"رفيق يفوز لما ما يحتاجونه.","e.c":"جرّب المحاكاة",
 "c.t":"شنو تستخدم العوايل اليوم","c.l":"غيره يساعد شوي. بس ولا واحد يشوف الطفل ويتكلم بلهجته ويتراجع.",
 "c.h1":"جدول صور","c.h2":"الأهل بكل خطوة","c.h3":"تطبيق آيباد","c.h4":"رفيق",
